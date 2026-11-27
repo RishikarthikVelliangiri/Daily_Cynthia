@@ -1,0 +1,159 @@
+Daily Champion 2027-03-01  seed 20270301  rerolls 0
+  Lv76 Yanmega     [Speed Boost] Giga Impact / SolarBeam / Signal Beam / Substitute
+  Lv76 Hitmonlee   [Limber] Focus Blast / Jump Kick / Rain Dance / Focus Punch
+  Lv76 Pachirisu   [Run Away] Thunder / Rollout / Growl / Quick Attack
+  Lv76 Cradily     [Suction Cups] Secret Power / Rock Slide / Earthquake / Swords Dance
+  Lv76 Lunatone    [Levitate] Blizzard / Rock Tomb / Hidden Power / Swagger
+  Lv76 Mismagius   [Levitate] Thunder / Hidden Power / Shadow Ball / Curse
+  Go! YANMEGA!
+  Cynthia sent out SPIRITOMB!
+  The foe’s SPIRITOMB is exerting its Pressure!
+
+== Turn 1 ==
+  YANMEGA used SolarBeam!
+  YANMEGA absorbed light!
+  The foe’s SPIRITOMB used Silver Wind!
+    [p1 HP 234/256]
+  It’s not very effective...
+  The foe’s SPIRITOMB’s Attack rose!
+  The foe’s SPIRITOMB’s Defense rose!
+  The foe’s SPIRITOMB’s Sp. Atk rose!
+  The foe’s SPIRITOMB’s Sp. Def rose!
+  The foe’s SPIRITOMB’s Speed rose!
+  YANMEGA’s Speed rose!
+
+== Turn 2 ==
+  YANMEGA used SolarBeam!
+    [p2 HP 128/184]
+  The foe’s SPIRITOMB used Psychic!
+    [p1 HP 147/256]
+  YANMEGA’s Speed rose!
+
+== Turn 3 ==
+  YANMEGA used SolarBeam!
+  YANMEGA absorbed light!
+  The foe’s SPIRITOMB used Dark Pulse!
+    [p1 HP 15/256]
+  YANMEGA’s Speed rose!
+
+== Turn 4 ==
+  YANMEGA used SolarBeam!
+    [p2 HP 75/184]
+  The foe’s SPIRITOMB used Silver Wind!
+    [p1 HP 0/100]
+  It’s not very effective...
+  The foe’s SPIRITOMB’s Attack rose!
+  The foe’s SPIRITOMB’s Defense rose!
+  The foe’s SPIRITOMB’s Sp. Atk rose!
+  The foe’s SPIRITOMB’s Sp. Def rose!
+  The foe’s SPIRITOMB’s Speed rose!
+  YANMEGA fainted!
+  YANMEGA, come back! Go! MISMAGIUS!
+
+== Turn 5 ==
+  MISMAGIUS used Shadow Ball!
+    [p2 HP 38/184]
+  The foe’s SPIRITOMB’s Sp. Def fell!
+  The foe’s SPIRITOMB used Dark Pulse!
+    [p1 HP 0/100]
+  It’s super effective!
+  MISMAGIUS fainted!
+  MISMAGIUS, come back! Go! CRADILY!
+
+== Turn 6 ==
+  Cynthia used Full Restore!
+    [p2 HP 184/184]
+  CRADILY used Rock Slide!
+    [p2 HP 154/184]
+
+== Turn 7 ==
+  The foe’s SPIRITOMB used Psychic!
+    [p1 HP 103/256]
+  A critical hit!
+  CRADILY used Rock Slide!
+    [p2 HP 123/184]
+
+== Turn 8 ==
+  The foe’s SPIRITOMB used Dark Pulse!
+    [p1 HP 0/100]
+  CRADILY fainted!
+  CRADILY, come back! Go! LUNATONE!
+
+== Turn 9 ==
+  The foe’s SPIRITOMB used Embargo!
+  LUNATONE can’t use items anymore!
+  LUNATONE used Blizzard!
+  LUNATONE’s attack missed!
+
+== Turn 10 ==
+  The foe’s SPIRITOMB used Psychic!
+    [p1 HP 185/231]
+  It’s not very effective...
+  LUNATONE used Blizzard!
+    [p2 HP 79/184]
+
+== Turn 11 ==
+  The foe’s SPIRITOMB used Psychic!
+    [p1 HP 138/231]
+  It’s not very effective...
+  LUNATONE used Blizzard!
+    [p2 HP 28/184]
+
+== Turn 12 ==
+  The foe’s SPIRITOMB used Dark Pulse!
+    [p1 HP 0/100]
+  It’s super effective!
+  LUNATONE fainted!
+  LUNATONE, come back! Go! PACHIRISU!
+
+== Turn 13 ==
+  PACHIRISU used Thunder!
+    [p2 HP 0/100]
+  The foe’s SPIRITOMB fainted!
+  Cynthia sent out GASTRODON!
+
+== Turn 14 ==
+  PACHIRISU used Quick Attack!
+    [p2 HP 237/277]
+  A critical hit!
+  The foe’s GASTRODON used Stone Edge!
+    [p1 HP 159/216]
+
+== Turn 15 ==
+  PACHIRISU used Quick Attack!
+    [p2 HP 191/277]
+  A critical hit!
+  The foe’s GASTRODON used Earthquake!
+    [p1 HP 0/100]
+  It’s super effective!
+  PACHIRISU fainted!
+  PACHIRISU, come back! Go! HITMONLEE!
+
+== Turn 16 ==
+  HITMONLEE used Jump Kick!
+    [p2 HP 65/277]
+  The foe’s GASTRODON used Stone Edge!
+    [p1 HP 139/201]
+  A critical hit!
+  It’s not very effective...
+
+== Turn 17 ==
+  Cynthia sent out ROSERADE!
+  HITMONLEE used Focus Blast!
+  HITMONLEE’s attack missed!
+
+== Turn 18 ==
+  HITMONLEE is tightening its focus!
+  The foe’s ROSERADE used Energy Ball!
+    [p1 HP 66/201]
+  HITMONLEE used Focus Punch!
+
+== Turn 19 ==
+  HITMONLEE is tightening its focus!
+  The foe’s ROSERADE used Extrasensory!
+    [p1 HP 0/100]
+  It’s super effective!
+  HITMONLEE fainted!
+  You lost against Champion Cynthia!
+
+Winner: cynthia after 19 turns

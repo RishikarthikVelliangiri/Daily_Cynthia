@@ -1,0 +1,208 @@
+Daily Champion 2026-10-16  seed 2026101601  rerolls 1
+  Lv76 Toxicroak   [Anticipation] Payback / Mud Bomb / Captivate / Dark Pulse
+  Lv76 Magmortar   [Flame Body] Brick Break / Rock Tomb / Focus Blast / Ember
+  Lv76 Exeggutor   [Chlorophyll] Thief / Psychic / Stomp / Giga Impact
+  Lv76 Milotic     [Marvel Scale] Ice Beam / Avalanche / Blizzard / Refresh
+  Lv76 Bibarel     [Unaware] Grass Knot / Hidden Power / Defense Curl / Surf
+  Lv76 Marowak     [Rock Head] Stone Edge / Bonemerang / Rock Slide / Fire Blast
+  Go! TOXICROAK!
+  Cynthia sent out SPIRITOMB!
+  The foe’s SPIRITOMB is exerting its Pressure!
+
+== Turn 1 ==
+  TOXICROAK used Dark Pulse!
+    [p2 HP 137/184]
+  The foe’s SPIRITOMB flinched!
+
+== Turn 2 ==
+  TOXICROAK used Dark Pulse!
+    [p2 HP 94/184]
+  The foe’s SPIRITOMB used Embargo!
+  TOXICROAK can’t use items anymore!
+
+== Turn 3 ==
+  TOXICROAK used Dark Pulse!
+    [p2 HP 0/100]
+  A critical hit!
+  The foe’s SPIRITOMB fainted!
+  Cynthia sent out GASTRODON!
+
+== Turn 4 ==
+  TOXICROAK used Dark Pulse!
+    [p2 HP 224/277]
+  The foe’s GASTRODON flinched!
+
+== Turn 5 ==
+  TOXICROAK used Dark Pulse!
+    [p2 HP 170/277]
+  The foe’s GASTRODON flinched!
+
+== Turn 6 ==
+  TOXICROAK used Dark Pulse!
+    [p2 HP 122/277]
+  The foe’s GASTRODON used Muddy Water!
+    [p1 HP 148/251]
+
+== Turn 7 ==
+  TOXICROAK used Dark Pulse!
+    [p2 HP 71/277]
+  The foe’s GASTRODON used Earthquake!
+    [p1 HP 0/100]
+  It’s super effective!
+  TOXICROAK fainted!
+  TOXICROAK, come back! Go! MILOTIC!
+
+== Turn 8 ==
+  MILOTIC used Ice Beam!
+    [p2 HP 3/277]
+  The foe’s GASTRODON was frozen solid!
+  The foe’s GASTRODON is frozen solid!
+
+== Turn 9 ==
+  Cynthia used Full Restore!
+    [p2 HP 277/277]
+  The foe’s GASTRODON thawed out!
+  MILOTIC used Ice Beam!
+    [p2 HP 215/277]
+
+== Turn 10 ==
+  MILOTIC used Ice Beam!
+    [p2 HP 152/277]
+  The foe’s GASTRODON used Stone Edge!
+    [p1 HP 215/269]
+
+== Turn 11 ==
+  MILOTIC used Ice Beam!
+    [p2 HP 84/277]
+  The foe’s GASTRODON used Muddy Water!
+  The attack of the foe’s GASTRODON missed!
+
+== Turn 12 ==
+  MILOTIC used Ice Beam!
+    [p2 HP 22/277]
+  The foe’s GASTRODON used Earthquake!
+    [p1 HP 142/269]
+
+== Turn 13 ==
+  MILOTIC used Ice Beam!
+    [p2 HP 0/100]
+  The foe’s GASTRODON fainted!
+  Cynthia sent out ROSERADE!
+
+== Turn 14 ==
+  MILOTIC used Ice Beam!
+    [p2 HP 68/200]
+  It’s super effective!
+  The foe’s ROSERADE used Energy Ball!
+    [p1 HP 0/100]
+  A critical hit!
+  It’s super effective!
+  MILOTIC fainted!
+  MILOTIC, come back! Go! MAGMORTAR!
+
+== Turn 15 ==
+  MAGMORTAR used Brick Break!
+    [p2 HP 32/200]
+  It’s not very effective...
+  The foe’s ROSERADE used Sludge Bomb!
+    [p1 HP 152/239]
+  MAGMORTAR was poisoned!
+    [p1 HP 123/239]
+  MAGMORTAR is hurt by poison!
+
+== Turn 16 ==
+  Cynthia used Full Restore!
+    [p2 HP 200/200]
+  MAGMORTAR used Brick Break!
+    [p2 HP 161/200]
+  It’s not very effective...
+    [p1 HP 94/239]
+  MAGMORTAR is hurt by poison!
+
+== Turn 17 ==
+  MAGMORTAR used Ember!
+    [p2 HP 65/200]
+  It’s super effective!
+  The foe’s ROSERADE used Shadow Ball!
+    [p1 HP 37/239]
+    [p1 HP 8/239]
+  MAGMORTAR is hurt by poison!
+
+== Turn 18 ==
+  Cynthia sent out GARCHOMP!
+  MAGMORTAR used Brick Break!
+    [p2 HP 221/272]
+    [p1 HP 0/100]
+  MAGMORTAR is hurt by poison!
+  MAGMORTAR fainted!
+  MAGMORTAR, come back! Go! EXEGGUTOR!
+
+== Turn 19 ==
+  The foe’s GARCHOMP used Earthquake!
+    [p1 HP 214/269]
+  It’s not very effective...
+  EXEGGUTOR used Psychic!
+    [p2 HP 98/272]
+    [p2 HP 166/272]
+  The foe’s GARCHOMP restored its health using its Sitrus Berry!
+
+== Turn 20 ==
+  The foe’s GARCHOMP used Dragon Rush!
+    [p1 HP 108/269]
+  EXEGGUTOR used Psychic!
+    [p2 HP 39/272]
+
+== Turn 21 ==
+  The foe’s GARCHOMP used Giga Impact!
+    [p1 HP 9/269]
+  EXEGGUTOR used Thief!
+    [p2 HP 14/272]
+
+== Turn 22 ==
+  The foe’s GARCHOMP must recharge!
+  EXEGGUTOR used Thief!
+    [p2 HP 0/100]
+  The foe’s GARCHOMP fainted!
+  Cynthia sent out ROSERADE!
+
+== Turn 23 ==
+  The foe’s ROSERADE used Shadow Ball!
+    [p1 HP 0/100]
+  It’s super effective!
+  EXEGGUTOR fainted!
+  EXEGGUTOR, come back! Go! BIBAREL!
+
+== Turn 24 ==
+  The foe’s ROSERADE used Extrasensory!
+    [p1 HP 172/245]
+  BIBAREL used Hidden Power!
+    [p2 HP 32/200]
+
+== Turn 25 ==
+  Cynthia used Full Restore!
+    [p2 HP 200/200]
+  BIBAREL used Hidden Power!
+    [p2 HP 167/200]
+
+== Turn 26 ==
+  The foe’s ROSERADE used Energy Ball!
+    [p1 HP 0/100]
+  It’s super effective!
+  BIBAREL fainted!
+  BIBAREL, come back! Go! MAROWAK!
+
+== Turn 27 ==
+  The foe’s ROSERADE used Energy Ball!
+    [p1 HP 28/216]
+  It’s super effective!
+  MAROWAK used Stone Edge!
+  MAROWAK’s attack missed!
+
+== Turn 28 ==
+  The foe’s ROSERADE used Energy Ball!
+    [p1 HP 0/100]
+  It’s super effective!
+  MAROWAK fainted!
+  You lost against Champion Cynthia!
+
+Winner: cynthia after 28 turns

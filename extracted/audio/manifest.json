@@ -1,0 +1,41 @@
+{
+ "bgm": {
+  "battle_champion": {
+   "file": "bgm_battle_champion.ogg",
+   "seq": "SEQ_BA_CHANP",
+   "loopStart": 8.053929,
+   "loopEnd": 85.076784,
+   "duration": 85.076784
+  },
+  "victory_champion": {
+   "file": "bgm_victory_champion.ogg",
+   "seq": "SEQ_WINCHAMP",
+   "loopStart": 10.601381,
+   "loopEnd": 34.606881,
+   "duration": 34.606881
+  },
+  "encounter_champion": {
+   "file": "bgm_encounter_champion.ogg",
+   "seq": "SEQ_EYE_CHAMP",
+   "loopStart": 4.761519,
+   "loopEnd": 40.415516,
+   "duration": 40.415516
+  },
+  "champion_room": {
+   "file": "bgm_champion_room.ogg",
+   "seq": "SEQ_D_LEAGUE",
+   "loopStart": 0.864795,
+   "loopEnd": 74.595209,
+   "duration": 74.595209
+  }
+ },
+ "se": {
+  "hit": "se_hit.ogg",
+  "hit_super": "se_hit_super.ogg",
+  "hit_weak": "se_hit_weak.ogg",
+  "select": "se_select.ogg",
+  "cursor": "se_cursor.ogg",
+  "hp_low": "se_hp_low.ogg"
+ },
+ "cryFormat": "wav"
+}

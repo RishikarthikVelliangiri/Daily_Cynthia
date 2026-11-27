@@ -1,0 +1,198 @@
+Daily Champion 2026-12-25  seed 2026122503  rerolls 3
+  Lv76 Cherrim     [Flower Gift] Take Down / Secret Power / Giga Impact / Flash
+  Lv76 Golem       [Sturdy] Return / Explosion / Flamethrower / Brick Break
+  Lv76 Infernape   [Blaze] Fire Punch / Secret Power / U-turn / Stealth Rock
+  Lv76 Weezing     [Levitate] Explosion / Thief / Spite / Psybeam
+  Lv76 Venomoth    [Shield Dust] Giga Drain / U-turn / Return / Bug Bite
+  Lv76 Kangaskhan  [Scrappy] Dig / Giga Impact / Blizzard / Focus Blast
+  Go! CHERRIM!
+  Cynthia sent out SPIRITOMB!
+  The foe’s SPIRITOMB is exerting its Pressure!
+
+== Turn 1 ==
+  CHERRIM, come back! Go! INFERNAPE!
+  The foe’s SPIRITOMB used Psychic!
+    [p1 HP 23/241]
+  A critical hit!
+  It’s super effective!
+
+== Turn 2 ==
+  INFERNAPE used Fire Punch!
+    [p2 HP 85/184]
+  The foe’s SPIRITOMB used Embargo!
+  INFERNAPE can’t use items anymore!
+
+== Turn 3 ==
+  INFERNAPE used Fire Punch!
+    [p2 HP 0/100]
+  The foe’s SPIRITOMB fainted!
+  Cynthia sent out GASTRODON!
+
+== Turn 4 ==
+  INFERNAPE used Secret Power!
+    [p2 HP 145/277]
+  A critical hit!
+  The foe’s GASTRODON used Stone Edge!
+  The attack of the foe’s GASTRODON missed!
+
+== Turn 5 ==
+  INFERNAPE used Secret Power!
+    [p2 HP 80/277]
+  The foe’s GASTRODON is paralyzed! It may be unable to move!
+  The foe’s GASTRODON used Earthquake!
+    [p1 HP 0/100]
+  It’s super effective!
+  INFERNAPE fainted!
+  INFERNAPE, come back! Go! KANGASKHAN!
+
+== Turn 6 ==
+  KANGASKHAN used Dig!
+  KANGASKHAN burrowed its way under the ground!
+  The foe’s GASTRODON is paralyzed! It can’t move!
+
+== Turn 7 ==
+  KANGASKHAN used Dig!
+    [p2 HP 13/277]
+  The foe’s GASTRODON used Sludge Bomb!
+    [p1 HP 231/285]
+
+== Turn 8 ==
+  Cynthia used Full Restore!
+    [p2 HP 277/277]
+  KANGASKHAN used Dig!
+  KANGASKHAN burrowed its way under the ground!
+
+== Turn 9 ==
+  KANGASKHAN used Dig!
+    [p2 HP 208/277]
+  The foe’s GASTRODON used Muddy Water!
+    [p1 HP 147/285]
+
+== Turn 10 ==
+  KANGASKHAN used Giga Impact!
+    [p2 HP 28/277]
+  The foe’s GASTRODON used Muddy Water!
+    [p1 HP 63/285]
+
+== Turn 11 ==
+  Cynthia sent out LUCARIO!
+  KANGASKHAN must recharge!
+
+== Turn 12 ==
+  KANGASKHAN used Dig!
+  KANGASKHAN burrowed its way under the ground!
+  The foe’s LUCARIO used Dragon Pulse!
+  The attack of the foe’s LUCARIO missed!
+
+== Turn 13 ==
+  KANGASKHAN used Dig!
+    [p2 HP 75/215]
+  It’s super effective!
+  The foe’s LUCARIO used Dragon Pulse!
+    [p1 HP 0/100]
+  KANGASKHAN fainted!
+  KANGASKHAN, come back! Go! GOLEM!
+
+== Turn 14 ==
+  The foe’s LUCARIO used Earthquake!
+    [p1 HP 159/247]
+  It’s super effective!
+  GOLEM used Explosion!
+    [p2 HP 0/100]
+  It’s not very effective...
+  GOLEM fainted!
+  The foe’s LUCARIO fainted!
+  Cynthia sent out GASTRODON!
+  GOLEM, come back! Go! CHERRIM!
+
+== Turn 15 ==
+  Cynthia used Full Restore!
+    [p2 HP 277/277]
+  CHERRIM used Take Down!
+    [p2 HP 224/277]
+    [p1 HP 218/231]
+  CHERRIM is hit with recoil!
+
+== Turn 16 ==
+  CHERRIM used Giga Impact!
+    [p2 HP 134/277]
+  The foe’s GASTRODON used Stone Edge!
+    [p1 HP 166/231]
+
+== Turn 17 ==
+  CHERRIM must recharge!
+  The foe’s GASTRODON used Stone Edge!
+    [p1 HP 109/231]
+
+== Turn 18 ==
+  CHERRIM used Giga Impact!
+    [p2 HP 49/277]
+  The foe’s GASTRODON used Stone Edge!
+  The attack of the foe’s GASTRODON missed!
+
+== Turn 19 ==
+  CHERRIM must recharge!
+  The foe’s GASTRODON used Earthquake!
+    [p1 HP 65/231]
+  It’s not very effective...
+
+== Turn 20 ==
+  CHERRIM used Take Down!
+    [p2 HP 0/100]
+  The foe’s GASTRODON fainted!
+    [p1 HP 53/231]
+  CHERRIM is hit with recoil!
+  Cynthia sent out ROSERADE!
+
+== Turn 21 ==
+  CHERRIM used Giga Impact!
+    [p2 HP 88/200]
+  The foe’s ROSERADE used Extrasensory!
+    [p1 HP 0/100]
+  CHERRIM fainted!
+  CHERRIM, come back! Go! WEEZING!
+
+== Turn 22 ==
+  The foe’s ROSERADE used Shadow Ball!
+    [p1 HP 152/224]
+  WEEZING’s Sp. Def fell!
+  WEEZING used Explosion!
+    [p2 HP 0/100]
+  WEEZING fainted!
+  The foe’s ROSERADE fainted!
+  Cynthia sent out MILOTIC!
+  WEEZING, come back! Go! VENOMOTH!
+
+== Turn 23 ==
+  VENOMOTH used U-Turn!
+    [p2 HP 192/253]
+  The foe’s MILOTIC used Ice Beam!
+    [p1 HP 162/231]
+
+== Turn 24 ==
+  VENOMOTH used U-Turn!
+    [p2 HP 125/253]
+  The foe’s MILOTIC used Ice Beam!
+    [p1 HP 92/231]
+
+== Turn 25 ==
+  VENOMOTH used Giga Drain!
+    [p2 HP 73/253]
+  It’s super effective!
+    [p1 HP 118/231]
+  The foe’s MILOTIC had its energy drained!
+  The foe’s MILOTIC used Mirror Coat!
+    [p1 HP 14/231]
+
+== Turn 26 ==
+  VENOMOTH used Giga Drain!
+    [p2 HP 15/253]
+  It’s super effective!
+    [p1 HP 43/231]
+  The foe’s MILOTIC had its energy drained!
+  The foe’s MILOTIC used Surf!
+    [p1 HP 0/100]
+  VENOMOTH fainted!
+  You lost against Champion Cynthia!
+
+Winner: cynthia after 26 turns

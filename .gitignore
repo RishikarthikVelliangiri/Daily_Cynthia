@@ -1,16 +1,14 @@
-# --- Nintendo data: NEVER commit ---
+# --- ROM / raw dumps ---
 *.nds
 *.sav
 rom/
 Diamond NDS/
-extracted/
-assets-extracted/
-web/public/extracted/
-**/contact-sheets/
-*.wav
-*.ogg
 
-# --- tooling ---
+# --- Claude / AI instructions ---
+CLAUDE.md
+.claude/
+
+# --- tooling & dependencies ---
 node_modules/
 dist/
 __pycache__/
@@ -19,3 +17,9 @@ __pycache__/
 .pytest_cache/
 graphify-out/
 .impeccable/
+
+# --- OS / environment ---
+.DS_Store
+Thumbs.db
+*.local
+.env
